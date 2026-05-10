@@ -1,4 +1,4 @@
-# 🔍 SD/TF Card Forensics Toolkit (SD/TF卡硬件底层溯源鉴定工具)
+# 🔍 SD/TF Card Inforamtion Toolkit (SD/TF卡硬件底层溯源鉴定工具)
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
 ![MicroPython](https://img.shields.io/badge/MicroPython-1.19+-green.svg)
@@ -61,14 +61,15 @@
 
 ```text
 ├── MCU_Firmware/
-│   └── main.py              # MicroPython 下位机核心代码 (直接烧录)
+│   └── main.py                     # MicroPython 下位机核心代码 (直接烧录)
+│   └── skystar-micropython.hex     # 下位机MicroPython固件
 ├── PC_Software/
-│   ├── app.py               # 上位机 Python 源码 (GUI + 串口通信)
-│   └── sd_database.json     # 本地热更新鉴定数据库 (自动生成)
+│   ├── app.py                      # 上位机 Python 源码 (GUI + 串口通信)
+│   └── sd_database.json            # 本地热更新鉴定数据库 (自动生成)
 ├── dist/
-│   └── SD卡硬件鉴定器.exe     # 打包好的 Windows 可执行文件
+│   └── TF.exe                      # 打包好的 Windows 可执行文件
 ├── README.md
-└── requirements.txt         # 上位机 Python 依赖列表
+└── requirements.txt                # 上位机 Python 依赖列表
 ```
 🤝 致谢与声明 (Acknowledgments)
 感谢 SD Association (SDA) 提供的物理层规范白皮书。
