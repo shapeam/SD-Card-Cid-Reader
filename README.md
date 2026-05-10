@@ -32,14 +32,19 @@
 
 ## 🚀 快速上手 (Quick Start)
 
+开始前，请阅读https://wiki.lckfb.com/zh-hans/fdb/micropython/quick-start.html
+本软件可完全不用下载任何编译工具，仅使用网页工具完成
+
 ### 下位机部署
-1. 将核心板通过 USB 连接电脑，使用 Thonny 等工具连接 MicroPython 环境。
-2. 将本项目中的 `main.py` 完整复制并保存到核心板的根目录。
-3. **关闭 Thonny**（释放串口占用）。
+1. 按https://wiki.lckfb.com/zh-hans/fdb/micropython/quick-start.html的教程，为开发板刷入MicroPython环境
+刷入时可使用https://wiki.lckfb.com/storage/html/skystar-web-dfu/index.html
+2. 打开https://wiki.lckfb.com/storage/html/micropython-web-IDE/index.html
+先删除开发板上已有的 `main.py` ，再将项目中的`main.py`下载，点击页面上的打开按钮，点击上传，将文件复制并保存到核心板的flash目录下。
+3. **关闭Web IDE**（释放串口占用）。
 
 ### 上位机运行
-1. 直接双击运行编译好的 `SD卡硬件鉴定器.exe`（首次运行会自动生成 `sd_database.json` 数据库文件）。
-2. 在核心板保持通电连接的情况下，**拔出你的 TF 卡，然后重新插入**（这是为了清空卡片内被底层唤醒的 SDIO 状态）。
+1. 直接双击运行编译好的 `TF.exe`（首次运行会自动生成 `sd_database.json` 数据库文件）。
+2. 在核心板保持通电连接的情况下，**拔出你的 TF/SD 卡，然后重新插入**（这是为了清空卡片内被底层唤醒的 SDIO 状态）。
 3. 按下开发板上的 **KEY** 按键。
 4. 电脑屏幕上将瞬间生成精美的硬件鉴定报告！
 
@@ -79,6 +84,6 @@
 本项目采用 MIT License 协议开源。你可以自由使用、修改和分发，但请保留原作者信息。
 
 
-以上内容均由gemini生成
+以上内容均由gemini生成之后人工修改而成（ai真是太好用辣！）
 
 
